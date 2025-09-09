@@ -1,0 +1,27 @@
+.imageBackGround {
+    height: 500px;
+    padding: 2rem 3% 0;
+    background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)), 
+    url('about-contact-background.jpg') center/cover no-repeat;
+    background-blend-mode: lighten;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.content {
+    padding: 0 20% 0;
+    position:relative;
+    z-index:1;
+    color: #080808;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #080808;
+  opacity: 1;
+}

@@ -1,0 +1,5 @@
+.imageBackGround {
+    padding: 2rem 3% 2rem;
+    background: linear-gradient(to bottom, rgb(36, 35, 35) 0.5%, rgba(0, 0, 0, 0.6) 20%, rgba(0, 0, 0, 0) 60%),
+    url('services-background.jpg') center/cover no-repeat;
+}

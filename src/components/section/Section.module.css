@@ -1,0 +1,43 @@
+.section {
+    padding: 0 14% 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 1) 35%, rgba(201, 183, 166, 1));
+}
+
+.sectionDiv {
+    padding: 2rem 3% 0;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.servicesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .servicesGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 5rem 5% 3rem;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+}

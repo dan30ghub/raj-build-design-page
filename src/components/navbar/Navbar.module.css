@@ -1,0 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 3%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #020202;
+  color: #fff;
+  z-index: 1000;
+  transition: background 0.3s ease-in-out;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks li {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.navLinks li:hover {
+  color: #ffc107;
+}
+
+@media (max-width: 768px) {
+  .navLinks {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+}
